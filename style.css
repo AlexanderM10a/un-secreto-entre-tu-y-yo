@@ -1,0 +1,725 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html, body{
+
+    width:100%;
+    height:100%;
+
+}
+
+
+body{
+
+    font-family:'Cormorant Garamond',serif;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.65)
+    ),
+
+    url("imagenes/fondo.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+/* CONTENEDOR PRINCIPAL */
+
+
+.escenario{
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:15px;
+
+}
+
+
+
+/* PORTADA */
+
+
+#portada{
+
+    text-align:center;
+
+    color:white;
+
+    animation:aparecer 2s;
+
+}
+
+
+
+#portada img{
+
+    width:280px;
+
+    max-width:70vw;
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+    0 25px 70px black;
+
+
+    margin-bottom:20px;
+
+}
+
+
+
+h1{
+
+    font-family:'Great Vibes';
+
+    font-size:75px;
+
+    font-weight:400;
+
+}
+
+
+
+#portada p{
+
+    font-size:27px;
+
+    margin:20px auto 30px;
+
+    line-height:1.4;
+
+}
+
+
+
+/* BOTONES */
+
+
+button{
+
+
+    padding:14px 32px;
+
+
+    border:none;
+
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+        45deg,
+        #d8b37f,
+        #b88652
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    cursor:pointer;
+
+
+    transition:.4s;
+
+
+}
+
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+/* LIBRO */
+
+
+#libro{
+
+    display:none;
+
+    width:100%;
+
+}
+
+
+
+.pagina{
+
+
+    width:850px;
+
+
+    max-width:95vw;
+
+
+    height:90vh;
+
+
+    padding:35px;
+
+
+    background:
+
+    rgba(255,248,242,.94);
+
+
+    backdrop-filter:blur(10px);
+
+
+    border-radius:30px;
+
+
+    box-shadow:
+
+    0 30px 100px rgba(0,0,0,.6);
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    justify-content:center;
+
+
+}
+
+
+
+/* CABECERA */
+
+
+.cabecera{
+
+    text-align:center;
+
+    font-size:25px;
+
+    color:#a17b65;
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* TITULO */
+
+
+.pagina h2{
+
+
+    font-family:'Great Vibes';
+
+
+    font-size:65px;
+
+
+    text-align:center;
+
+
+    color:#6d4c41;
+
+
+    font-weight:400;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+/* CONTENIDO */
+
+
+.contenedor{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    gap:35px;
+
+
+    flex:1;
+
+
+}
+
+
+
+#foto{
+
+
+    width:300px;
+
+
+    height:230px;
+
+
+    object-fit:cover;
+
+
+    background:white;
+
+
+    padding:10px;
+
+
+    border-radius:8px;
+
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.3);
+
+
+    transform:rotate(-4deg);
+
+
+    transition:.5s;
+
+
+}
+
+
+
+#foto:hover{
+
+    transform:rotate(0deg) scale(1.05);
+
+}
+
+
+
+
+.textoCaja{
+
+
+    max-width:330px;
+
+
+}
+
+
+
+#texto{
+
+
+    font-size:27px;
+
+
+    line-height:1.5;
+
+
+    color:#4e342e;
+
+
+    font-style:italic;
+
+
+}
+
+
+
+/* BOTONES DEL LIBRO */
+
+
+.botones{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    gap:35px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+.botones button{
+
+
+    width:60px;
+
+
+    height:60px;
+
+
+    padding:0;
+
+
+    border-radius:50%;
+
+
+    font-size:25px;
+
+
+}
+
+
+
+/* FINAL */
+
+
+#cerrado{
+
+
+    display:none;
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    max-width:700px;
+
+
+    animation:aparecer 2s;
+
+
+}
+
+
+
+#cerrado h1{
+
+
+    font-size:80px;
+
+
+}
+
+
+
+#cerrado p{
+
+
+    font-size:27px;
+
+
+    line-height:1.5;
+
+
+}
+
+
+
+.firma{
+
+
+    font-family:'Great Vibes';
+
+
+    font-size:50px;
+
+
+}
+
+
+
+/* ANIMACIONES */
+
+
+.animar{
+
+
+    animation:
+
+    pasarPagina 1s ease;
+
+
+}
+
+
+
+@keyframes pasarPagina{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:
+
+        translateX(80px)
+        rotateY(-10deg);
+
+
+    }
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:
+
+        translateX(0)
+        rotateY(0);
+
+
+    }
+
+
+}
+
+
+
+@keyframes aparecer{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+/* CELULAR */
+
+
+@media(max-width:850px){
+
+
+    .escenario{
+
+        padding:10px;
+
+    }
+
+
+
+    .pagina{
+
+
+        width:100%;
+
+
+        height:95vh;
+
+
+        padding:18px;
+
+
+    }
+
+
+
+    .cabecera{
+
+
+        font-size:20px;
+
+
+    }
+
+
+
+    .pagina h2{
+
+
+        font-size:45px;
+
+
+        margin-bottom:10px;
+
+
+    }
+
+
+
+    .contenedor{
+
+
+        flex-direction:column;
+
+
+        gap:12px;
+
+
+    }
+
+
+
+    #foto{
+
+
+        width:210px;
+
+
+        height:160px;
+
+
+    }
+
+
+
+    .textoCaja{
+
+
+        max-width:100%;
+
+
+        text-align:center;
+
+
+    }
+
+
+
+    #texto{
+
+
+        font-size:20px;
+
+
+        line-height:1.35;
+
+
+    }
+
+
+
+    .botones{
+
+
+        margin-top:10px;
+
+
+    }
+
+
+
+    .botones button{
+
+
+        width:50px;
+
+
+        height:50px;
+
+
+        font-size:20px;
+
+
+    }
+
+
+
+    h1{
+
+
+        font-size:55px;
+
+
+    }
+
+
+
+    #portada p{
+
+
+        font-size:22px;
+
+
+    }
+
+
+
+    #cerrado p{
+
+
+        font-size:22px;
+
+
+    }
+
+
+
+    .firma{
+
+
+        font-size:45px;
+
+
+    }
+
+
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestra Historia ❤️ | Alexander & Maythé</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Música -->
+    <audio id="musica" loop>
+        <source src="audio/Querida Lara Jean (mp3cut.net).mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="escenario">
+
+        <!-- PORTADA -->
+
+        <div id="portada">
+
+            <img src="imagenes/portada.png" alt="Portada">
+
+            <h1>Nuestra Historia ❤️</h1>
+
+            <p>
+                Hay historias que comienzan con una casualidad...
+                <br>
+                La nuestra comenzó con una sonrisa.
+            </p>
+
+            <button onclick="abrirLibro()">
+                Abrir carta 💌
+            </button>
+
+        </div>
+
+
+
+        <!-- LIBRO -->
+
+        <div id="libro">
+
+            <div class="pagina">
+
+                <div class="cabecera">
+                    ✿ Nuestra Historia ✿
+                </div>
+
+                <h2 id="titulo"></h2>
+
+                <div class="contenedor">
+
+                    <img id="foto" src="" alt="Nuestro recuerdo">
+
+                    <div class="textoCaja">
+
+                        <p id="texto"></p>
+
+                    </div>
+
+                </div>
+
+                <div class="botones">
+
+                    <button onclick="anterior()">
+                        ❮
+                    </button>
+
+                    <button onclick="siguiente()">
+                        ❯
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FINAL -->
+
+        <div id="cerrado">
+
+            <p>
+
+                Nuestra historia nunca ha sido perfecta.
+
+                Ha estado llena de aprendizajes, de sonrisas,
+                de momentos difíciles y de recuerdos que jamás cambiaría por nada.
+
+                Si pudiera volver al principio...
+
+                <br><br>
+
+                volvería a elegir la misma sonrisa,
+                el mismo camino
+                y a la misma persona.
+
+                <span class="firma">
+                    Te amaré ahora y para siempre, Maythé.
+
+                    Con amor,
+
+                    <br>
+
+                    Alexander ❤️
+
+                </span>
+
+            </p>
+
+            <br>
+
+            <button onclick="volverLeer()">
+                Leer nuestra historia otra vez 📖
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
